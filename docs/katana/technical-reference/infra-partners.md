@@ -85,6 +85,7 @@ You can also use Katana on other wallets that allow you to add a custom chain, s
 ### Blockchain Data APIs
 
 - [Codex](https://codex.io)
+- [SQD Portal](https://sqd.dev/chains/katana/)
 - [Zerion API](https://zerion.io/api)
 
 ### Blockchain Data Streaming
