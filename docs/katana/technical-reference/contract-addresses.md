@@ -10,7 +10,7 @@ Is something wrong or missing? Send a [PR](https://github.com/katana-network/kat
 
 [https://github.com/katana-network/tokenlist/](https://github.com/katana-network/tokenlist/)
 
-The tokenlist is the official source for token information on Katana. By featuring in it, tokens are automatically featured on clients that read it, such as our [Katana App](https://app.katana.network) and the [Katana Bridge UI](https://bridge.katana.network).
+The tokenlist is the official source for token information on Katana. By featuring in it, tokens are automatically featured on clients that read it, such as our [Katana App](https://app.katana.network/).
 
 Send a PR w/ the required information to be added to the Katana Tokenlist.
 
