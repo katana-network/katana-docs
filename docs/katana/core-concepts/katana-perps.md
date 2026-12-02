@@ -11,6 +11,32 @@ Katana Perps is built by the team behind IDEX, bringing years of experience runn
 
 You can trade at [perps.katana.network](https://perps.katana.network). To learn more about the launch, read [Perpetual Futures on Katana: How Katana Perps Works](https://katana.network/blog/katana-perps-is-live).
 
+## Katana Perps at a Glance: Markets, Leverage and Fees
+
+Katana Perps lists 10 perpetual markets with up to 50x leverage. Default fees are 0.02% taker and 0.005% maker, and placing or cancelling orders costs no gas.
+
+| Market | Max leverage |
+| --- | --- |
+| BTC-USD | 50x |
+| ETH-USD | 50x |
+| SOL-USD | 20x |
+| XRP-USD | 20x |
+| DOGE-USD | 10x |
+| HYPE-USD | 10x |
+| PUMP-USD | 10x |
+| ZEC-USD | 10x |
+| KAT-USD | 5x |
+| TAO-USD | 5x |
+
+| Fee | Rate |
+| --- | --- |
+| Taker | 0.02% of notional |
+| Maker | 0.005% of notional |
+| Order gas | None (trading and settlement are gas-free) |
+| Funding | Paid between longs and shorts every 8 hours (00:00, 08:00 and 16:00 UTC) |
+
+Markets, leverage limits and fees can change. For current values, see [Markets](https://docs-perps.katana.network/markets-and-market-details), [Fees](https://docs-perps.katana.network/fees) and [Funding Payments](https://docs-perps.katana.network/funding-payments) in the Katana Perps docs. Last updated: 1 December 2026.
+
 ## How Do Onchain Perps Work on Katana?
 
 A perpetual future (perp) is a contract that lets you trade on the price of an asset without owning it and without an expiry date. You can profit if the price moves in the direction you bet on, and leverage lets you open a larger position than your collateral alone would allow.
@@ -24,7 +50,7 @@ Katana Perps combines the speed of a centralized exchange with the safety of onc
 
 ### Trading Features
 
-- **Markets:** perpetual markets for major crypto assets and markets native to the Katana ecosystem, with more added over time.
+- **Markets:** 10 perpetual markets, including BTC, ETH, SOL and KAT, with up to 50x leverage and more added over time. See the [table above](#katana-perps-at-a-glance-markets-leverage-and-fees).
 - **Collateral:** vbUSDC.
 - **Cross-margin:** your collateral is shared across all your open positions. This uses collateral more efficiently, but losses in one position reduce the margin available to the others.
 - **Order types:** market, limit, stop-loss, take-profit and conditional orders, with time-in-force options including GTC, post-only, IOC and FOK.

@@ -206,7 +206,7 @@ plugins:
           - katana/how-to/kat-convert-vkat-to-avkat.md: "How to convert a sunset vKAT NFT to avKAT on Katana Network: no deadline, conversion at the current exchange rate, and a developer walkthrough using viem."
           - katana/how-to/kat-unstake-and-exit.md: "Unstake KAT and exit avKAT: how the 7-day cooldown and declining exit fee work, how to start, complete or cancel a withdrawal, exit early, or swap on a DEX."
           - katana/technical-reference/infra-partners.md: "Katana Network infrastructure partners: RPC providers, block explorers, wallets, oracles, bridges, indexers, data APIs and developer tooling that support Katana."
-          - katana/technical-reference/bridging.md: "Bridging reference for Katana Network (chain ID 747474): which bridge to use for each core asset, and how to bridge to and from Katana as a developer."
+          - katana/technical-reference/bridging.md: "How to bridge assets to Katana Network (chain ID 747474): bridge with the Katana App, other supported bridges, and developer bridge contracts."
         Start Building:
           - katana/get-started/community-page.md: "Join the Katana developer community: connect on Telegram, follow Katana updates, and contribute to the docs, examples and DeFi building blocks on Katana Network."
           - katana/get-started/technical-reference-testnet.md: "Bokuto testnet reference for Katana Network (chain ID 737373): RPC URLs, block explorers, chain configuration and how to bridge to the testnet."

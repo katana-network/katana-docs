@@ -15,7 +15,7 @@ Learn more on [L2Beat](https://l2beat.com/scaling/projects/katana).
 | (Conduit Public RPC)    | [https://rpc.katanarpc.com/](https://rpc.katanarpc.com/)                   |
 | Gas Token               | ETH                                                                        |
 | Block explorer          | [https://katanascan.com/](https://katanascan.com/)                         |
-| Canonical Bridge UI     | [https://bridge.katana.network/](https://bridge.katana.network/)           |
+| Bridge UI (Katana App)  | [https://app.katana.network/](https://app.katana.network/)                 |
 
 Notes: Our official public RPC is fronted by a load balancer. Users are rate limited at 100 requests/second.
 WSS is not supported on it, but you can use the Conduit public RPC (or use another [RPC provider](https://docs.katana.network/katana/technical-reference/infra-partners/#rpc-providers)).
