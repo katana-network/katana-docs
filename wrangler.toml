@@ -11,5 +11,11 @@ directory = "site"
 [env.staging]
 routes = [{ pattern = "docs.staging.katana.network", custom_domain = true }]
 
+# Staging in the Katana Cloudflare account, deployed by Workers Builds (the
+# GitHub Actions deploy keeps deploying env.staging to the Polygon account
+# until the domain cutover).
+[env.app-dev]
+routes = [{ pattern = "docs.katana-app-dev.com", custom_domain = true }]
+
 [env.production]
 routes = [{ pattern = "docs.katana.network", custom_domain = true }]
