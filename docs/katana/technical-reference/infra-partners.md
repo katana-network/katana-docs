@@ -21,6 +21,7 @@ description: "Katana Network infrastructure partners: RPC providers, block explo
 - [Etherscan](https://katanascan.com)
 - [Blockscout](https://explorer.katanarpc.com/)
 - [Tenderly Block Explorer](https://dashboard.tenderly.co/explorer/katana)
+- [Codex Scan](https://scan.codex.io/katana)
 
 ### Wallets
 
