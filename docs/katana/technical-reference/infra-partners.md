@@ -47,6 +47,7 @@ You can also use Katana on other wallets that allow you to add a custom chain, s
 - [LayerZero](https://docs.layerzero.network/v2/deployments/deployed-contracts?chains=katana)
 - [Symbiosis](https://app.symbiosis.finance/swap?chainIn=Ethereum&chainOut=Katana&tokenIn=ETH&tokenOut=0x203A662b0BD271A6ed5a60EdFbd04bFce608FD36)
 - [LI.FI](https://li.fi/)
+- [VIA Labs](https://developer.vialabs.tech/docs/general/supported-networks/)
 
 ---
 
