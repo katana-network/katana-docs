@@ -50,6 +50,7 @@ You can also use Katana on other wallets that allow you to add a custom chain, s
 
 ---
 
+- [Bitpont](https://www.bitpont.com/bridge/networks/evm-747474/receive/)
 - [Bungee](https://www.bungee.exchange/?toChainId=747474&toTokenAddress=0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee&fromChainId=10&fromTokenAddress=0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee)
 - [Enso happypath](https://happypath.enso.build/?tokenIn=0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee&outChainId=747474&chainId=1)
 - [Gas.zip](https://www.gas.zip/)
